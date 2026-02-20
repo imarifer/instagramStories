@@ -1,0 +1,54 @@
+1. ¿Qué es React Native?
+React Native es un marco de trabajo o framework utilizado para crear
+aplicaciones moviles hibridas utilizando herramientas web como
+JS, CSS y HTML.
+
+2. ¿Qué es una aplicación móvil?
+Una aplicación móvil es un software dedicado y desarrollado para disposivos móviles
+tales como smartphones o tabletas que nos ofrecen una forma diferente
+de interactuar con la tecnología y soluciones a nuestra vida diaria, en mi caso las
+aplicaciones que uso son YouTube e Instagram.
+
+3. Tipos de aplicaciones móviles
+Nativas: Aplicaciones desarrolladas especificamente para un sistema operativo
+en especifico tales como IOS o Android, con la finalidad de ofrecer un mejor rendimiento
+y mejor experiencia de usuario.
+
+Hibridas: Aplicaciones desarrolladas con herramientas web como HTML, CSS y JS, empaquetandolas
+en un contenedor nativo que lo que hace es transpilar al lenguaje nativo, nos ofrecen ventajas
+como reducción de costos, una sola base de código para multiples plataformas y nos brinda ese
+comportamiento de componentes nativo.
+
+Web progresivas: Sitios web que se comportan como aplicaciones móviles pero sin la necesidad
+de que se instale y funcionan de forma offline.
+
+La principal diferencia entre ellas es que mientras las nativas van
+dedicadas a un sistema operativo en particular las demás no, teniendo la ventaja estas mismas
+del rendimiento.
+
+4. Componentes básicos de React Native
+View: Funciona a modo de contenedor para dar estructura a los elementos dentro de la UI
+Text: Nos permite colocar texto tanto en la UI directamente como dentro de otros componentes
+Image: Nos permite colocar elementos visuales como imagenes, desde una ruta especifica
+TextInput: Permite recibir datos desde el teclado permitiendo la interacción entre la UI y el usuario
+
+5. useState
+¿Qué es useState?
+Es un hook que nos ofrece React para manejar el estado de nuestros componentes
+¿Para qué sirve?
+Permite el cambio de valor en ciertos datos que controlan el comportamiento
+de un componente y su renderizado
+Ejemplo sencillo
+Si tuvieramos un juego como una sopa de letras, te permitiría tener una variable que
+definiera la cantidad de puntos acertados, la cual irá aumentando dependiendo si has conseguido 
+encontrar la palabra correcta, lo que al final te podrá dar este resultado terminando el juego.
+
+6. Lógica en aplicaciones móviles
+¿Por qué es importante usar estados en una app?
+Te permite controlar el flujo dentro de los componentes de tu aplicación brindando esa interactividad en
+la experiencia de usuario 
+¿Qué pasaría si una app no tuviera estados dinámicos?
+La aplicación no sería más que una única pantalla estática que no reaccionaria a nada
+Menciona un ejemplo real donde usarías estados.
+Dentro de Tiktok, cuando reposteas un video, el bóton que te permite hacer eso en cuanto a su apariencia cambia dependiendo 
+si lo reposteaste o no.
